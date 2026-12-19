@@ -1,6 +1,6 @@
 import express from 'express';
 import pino from 'pino';
-import * as baileys from '@whiskeysockets/baileys';
+import * as baileys from '@whiskeysockets/baileys';const { useMultiFileAuthState, DisconnectReason } = baileys;
 const makeWASocket = baileys.default?.default ?? baileys.default ?? baileys.makeWASocket;
 import fs from 'node:fs';
 import path from 'node:path';
